@@ -9,6 +9,7 @@ This project aims to extract and transform data from RRED's REDCap on the data s
 - [ ] People and roles
 - [ ] Initial understanding and requirements
 - [ ] Project risks 
+- [ ] Kanban board
 
 
 Currently 0% of time budget used.

@@ -9,3 +9,8 @@ This project aims to extract and transform data from RRED's REDCap on the data s
 - [ ] People and roles
 - [ ] Initial understanding and requirements
 - [ ] Project risks 
+
+
+0% of time budget used
+
+![image](https://user-images.githubusercontent.com/8124189/218457903-afd93c48-8ffa-4b94-aea5-e17f65775a63.png)

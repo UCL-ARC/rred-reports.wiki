@@ -8,7 +8,7 @@ This project aims to extract and transform data from RRED's REDCap on the data s
 
 - [People and roles](People-and-roles)
 - [Initial understanding and requirements](Initial-understanding)
-- [ ] Project risks 
+- [Current risks](Top-risks-to-project)
 - [Kanban board](https://github.com/orgs/UCL-ARC/projects/23) for observability of project progress
 
 

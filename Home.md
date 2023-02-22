@@ -6,7 +6,7 @@ This project aims to extract and transform data from RRED's REDCap on the data s
 
 ## Project documentation
 
-- [ ] People and roles
+- [People and roles](/People-and-roles)
 - [ ] Initial understanding and requirements
 - [ ] Project risks 
 - [ ] Kanban board

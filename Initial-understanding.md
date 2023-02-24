@@ -23,7 +23,7 @@ Annual Timeline for RR
 Areas of work:
 
 - Extract and process data 
-    - Convert R script to python
+    - Improvements to data export process
     - Add unit tests for key methods and set up continuous integration testing and linting (making sure every changes passes tests and coding styles)
 - Data quality checks
     - Ensure from previous reports that we can catch errors in data

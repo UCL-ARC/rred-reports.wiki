@@ -27,6 +27,8 @@ Areas of work:
     - Add unit tests for key methods and set up continuous integration testing and linting (making sure every changes passes tests and coding styles)
 - Data quality checks
     - Ensure from previous reports that we can catch errors in data
+    - Output report of data errors found
+    - Trial run of reports (one at each level) with UAT
 - Report generation
     - Population of tables only from template word files by iteration
     - Sumarising and reporting any unresolvable errors

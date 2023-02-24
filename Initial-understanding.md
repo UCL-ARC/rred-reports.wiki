@@ -2,7 +2,7 @@
 
 Create maintainable code to extract RRED data from REDCap on the DSH. This should have quality checks and export anonymised data for reporting. Populate word document template tables with the reporting data and automate emailing reports. 
 
-## [Reading Recovary Evaluation Database (RRED)](https://www.ucl.ac.uk/reading-recovery-europe/reading-recovery-network/reading-recovery-evaluation-database) background
+## [Reading Recovery Evaluation Database (RRED)](https://www.ucl.ac.uk/reading-recovery-europe/reading-recovery-network/reading-recovery-evaluation-database) background
 
 - Reading Recovery (RR) is an intervention to designed to support struggling readers. RRED is used to collect pupil progress longitudinally from ~600 teachers and ~3000 pupils in the programme. 
 - Teachers use REDCap survey to enter their pupil's data, this is hosted on UCL's Data Safe Haven (DSH).

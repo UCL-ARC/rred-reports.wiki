@@ -10,8 +10,8 @@ Create maintainable code to extract RRED data from REDCap on the DSH. This shoul
 - Reports are generated at different levels:
   - School
   - Centre (national groupings of schools)
-  - National
-  - Implementation (entire study?)
+  - National (only for ireland or malta)
+  - Implementation (entire european study)
 
 Annual Timeline for RR
 

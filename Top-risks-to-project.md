@@ -8,7 +8,7 @@
 | 4 | 4 | 2 | creeping requirements | review of requirements every 2 weeks, order by value and push down nice to haves until all high priority issues are completed. Invite Gemma and Teresa to review project board |
 | 5 | 5 | 2 | no visibility on progress | visible [project board](https://github.com/orgs/UCL-ARC/projects/23), ideally write code in public repository and under an open source license. Hours used and project documentation in the [wiki](https://github.com/UCL-ARC/rred-reports/wiki) |
 | 6 | 6 | 2 | developers goldplating code, and not producing more valuable items | Tracer-bullet development to ensure that simple end-to-end case has viable structure before expanding will reduce risk of over engineering. Keep Gemma and Teresa involved in project board review | 
-| 7 | - | 2 | released software has low quality | disciplined development practices (version control, review, tests and CI). |  
+| 7 | 7 | 2 | released software has low quality | disciplined development practices (version control, review, tests and CI). |  
 
 \* defined as a 'work week' where developers are 'on' the project
 # Resolved risks

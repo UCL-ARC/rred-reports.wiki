@@ -12,7 +12,8 @@ This project aims to extract and transform data from RRED's REDCap on the data s
 - [Kanban board](https://github.com/orgs/UCL-ARC/projects/23) for observability of project progress
 
 
-W/C 2023-02-27: 95% of budget remaining.
+W/C 2023-03-13: 72% of budget remaining (edited 2023-03-14)
 Hours logged in black, scheduled hours in grey. 
 
-![image](https://user-images.githubusercontent.com/8124189/221536885-641ee67c-03db-4008-8878-f4bf877ed845.png)
+![image](https://user-images.githubusercontent.com/50363528/224962571-1a5762b1-3a39-4f0f-bc63-44580872fc84.png)
+
